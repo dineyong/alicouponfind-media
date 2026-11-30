@@ -1,127 +1,115 @@
 {
- "updatedAt": "2026-11-30T21:31:18+09:00",
+ "updatedAt": "2026-12-01T00:53:50+09:00",
  "basis": "결제창 직접 확인·알리 공식 배너·커뮤니티 제보 기준",
- "headline": "원화 3개 남음, 13만 리필 (23:30)",
+ "headline": "새 코드! 원화 3개, 달러 6개 (00:53)",
  "codes": [
   {
-   "code": "SUKR03",
+   "code": "TUKR03",
    "currency": "KRW",
    "minimum": 30000,
    "discount": 4300,
    "state": "ok",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.19 01:51",
-   "copies": 23
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GHRE08",
+   "code": "JHRE08",
    "currency": "KRW",
    "minimum": 80000,
    "discount": 11000,
    "state": "ok",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.19 01:51",
-   "copies": 32
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "ZXYH13",
+   "code": "XXYH13",
    "currency": "KRW",
    "minimum": 130000,
    "discount": 17000,
    "state": "ok",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.28 08:29",
-   "copies": 50
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "POLK19",
+   "code": "ZOLK19",
    "currency": "KRW",
    "minimum": 200000,
    "discount": 25000,
    "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.28 08:29",
-   "copies": 62
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": "12.01 00:40"
   },
   {
-   "code": "FXNT26",
+   "code": "LXNT26",
    "currency": "KRW",
    "minimum": 300000,
    "discount": 36000,
    "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.19 00:45",
-   "copies": 4
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": "12.01 00:40"
   },
   {
-   "code": "LKWA45",
+   "code": "YKWA45",
    "currency": "KRW",
    "minimum": 500000,
    "discount": 60000,
    "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.19 00:45",
-   "copies": 0
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": "12.01 00:40"
   },
   {
-   "code": "GONG03",
+   "code": "KLBP03",
    "currency": "USD",
    "minimum": 21,
    "discount": 3,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.27 08:28",
-   "copies": 32
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GONG08",
+   "code": "KLBP08",
    "currency": "USD",
    "minimum": 58,
    "discount": 8,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.24 20:28",
-   "copies": 24
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GONG13",
+   "code": "KLBP13",
    "currency": "USD",
    "minimum": 98,
    "discount": 13,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.23 21:32",
-   "copies": 16
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GONG19",
+   "code": "KLBP19",
    "currency": "USD",
    "minimum": 149,
    "discount": 19,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.23 17:28",
-   "copies": 19
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GONG26",
+   "code": "KLBP26",
    "currency": "USD",
    "minimum": 222,
    "discount": 26,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.24 08:28",
-   "copies": 17
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   },
   {
-   "code": "GONG45",
+   "code": "KLBP45",
    "currency": "USD",
    "minimum": 375,
    "discount": 45,
-   "state": "soldout",
-   "checkedAt": "2026-11-30T23:30:49+09:00",
-   "soldoutAt": "11.24 15:28",
-   "copies": 4
+   "state": "ok",
+   "checkedAt": "2026-12-01T00:53:38+09:00",
+   "soldoutAt": null
   }
  ],
  "cards": [
@@ -179,12 +167,20 @@
   }
  ],
  "gotchas": [
-  "원화 코드는 3만, 8만, 13만 원 구간 3개가 사용 가능해요(11.30 17:28). 13만 원 코드는 리필된 거라 금방 다시 소진될 수 있어요. 20만 원 이상 코드와 달러 코드는 모두 소진이에요. 할인코드는 주문 1건에 1개예요",
+  "12/1부터 원화, 달러 코드가 모두 새 코드로 바뀌었어요. 11월에 쓰던 코드는 결제창에서 '적용할 수 없는 코드'로 나와요. 할인코드는 주문 1건에 1개예요",
   "카드 할인은 달러 결제, 페이 할인은 원화 결제에서 받아요. 롯데 VISA는 체크카드, 트래블월렛 하이브리드가 안 됐다는 제보가 있어요. 결제창에서 카드 아래에 빨간 글씨로 할인 금액이 뜨는지 먼저 보세요",
   "초이스 전용 코드는 초이스 상품 중에서도 일부에만 붙어요. 초이스 상품인데도 안 된다는 제보가 있어요(11.27 DC 알리갤). 결제창에서 할인이 들어가는지 먼저 보세요",
   "주문을 취소해도 쓴 코드가 돌아오지 않고 '이미 사용한 코드'로 나온다는 제보가 있어요. 결제 전에 장바구니를 한 번에 정리하세요"
  ],
  "news": [
+  {
+   "at": "12.01",
+   "text": "00:10 12/1~12/3 새 달러 코드 6개(US$21 이상 3달러부터 US$375 이상 45달러까지)를 결제창에 넣어 봤는데 6개 모두 할인이 들어갔어요."
+  },
+  {
+   "at": "12.01",
+   "text": "00:40 원화 코드도 전부 새 코드로 바뀌었어요. 3만, 8만, 13만 원 코드는 사용 가능하고 20만, 30만, 50만 원 코드는 벌써 소진이에요. 11월 코드는 이제 '적용할 수 없는 코드'로 나와요."
+  },
   {
    "at": "11.30",
    "text": "18:26 뽐뿌와 DC 알리갤에 3달러, 8달러 쿠폰을 상품 페이지 가격 아래 '프로모션' 탭에서 다시 받을 수 있다는 제보가 올라왔어요. 받아 두면 계정에 저장된다는 설명이에요. 21:29 결제창에 코드를 직접 넣는 확인에서는 3달러, 8달러 코드가 소진으로 나왔어요. 상품 페이지에서 받을 수 있는지 먼저 보세요"
