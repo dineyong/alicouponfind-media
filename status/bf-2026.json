@@ -1,7 +1,7 @@
 {
  "updatedAt": "2026-12-01T09:30:36+09:00",
  "basis": "결제창 직접 확인·알리 공식 배너·커뮤니티 제보 기준",
- "headline": "원화 3개, 달러 6개 남음 (09:28)",
+ "headline": "원화 3개, 달러 6개 남음 (10:37)",
  "codes": [
   {
    "code": "TUKR03",
@@ -9,7 +9,7 @@
    "minimum": 30000,
    "discount": 4300,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -18,7 +18,7 @@
    "minimum": 80000,
    "discount": 11000,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -27,7 +27,7 @@
    "minimum": 130000,
    "discount": 17000,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -36,7 +36,7 @@
    "minimum": 200000,
    "discount": 25000,
    "state": "soldout",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": "12.01 00:40"
   },
   {
@@ -45,7 +45,7 @@
    "minimum": 300000,
    "discount": 36000,
    "state": "soldout",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": "12.01 00:40"
   },
   {
@@ -54,7 +54,7 @@
    "minimum": 500000,
    "discount": 60000,
    "state": "soldout",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": "12.01 00:40"
   },
   {
@@ -63,7 +63,7 @@
    "minimum": 21,
    "discount": 3,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -81,7 +81,7 @@
    "minimum": 98,
    "discount": 13,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -90,7 +90,7 @@
    "minimum": 149,
    "discount": 19,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -99,7 +99,7 @@
    "minimum": 222,
    "discount": 26,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   },
   {
@@ -108,7 +108,7 @@
    "minimum": 375,
    "discount": 45,
    "state": "ok",
-   "checkedAt": "2026-12-01T09:28:40+09:00",
+   "checkedAt": "2026-12-01T10:37:18+09:00",
    "soldoutAt": null
   }
  ],
