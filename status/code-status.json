@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T23:58:20+09:00",
+ "checkedAt": "2026-12-03T08:40:02+09:00",
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
   "TUKR03": {
@@ -27,10 +27,10 @@
    "state": "ok"
   },
   "KLBP13": {
-   "state": "ok"
+   "state": "soldout"
   },
   "KLBP19": {
-   "state": "ok"
+   "state": "soldout"
   },
   "KLBP26": {
    "state": "ok"
