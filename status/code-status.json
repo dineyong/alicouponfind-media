@@ -3,7 +3,7 @@
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
   "PTFM05": {
-   "state": "unknown"
+   "state": "ok"
   },
   "PKDT05": {
    "state": "ok"
