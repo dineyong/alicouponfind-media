@@ -1,41 +1,38 @@
 {
- "checkedAt": "2026-12-03T23:29:16+09:00",
+ "checkedAt": "2026-12-07T00:11:16+09:00",
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
-  "TUKR03": {
+  "PTFM05": {
    "state": "ok"
   },
-  "JHRE08": {
+  "PKDT05": {
    "state": "ok"
   },
-  "XXYH13": {
-   "state": "ok"
-  },
-  "ZOLK19": {
-   "state": "ok"
-  },
-  "LXNT26": {
-   "state": "ok"
-  },
-  "YKWA45": {
-   "state": "ok"
-  },
-  "KLBP03": {
-   "state": "ok"
-  },
-  "KLBP08": {
-   "state": "ok"
-  },
-  "KLBP13": {
+  "UYTF41": {
    "state": "soldout"
   },
-  "KLBP19": {
-   "state": "soldout"
-  },
-  "KLBP26": {
+  "GONG04": {
    "state": "ok"
   },
-  "KLBP45": {
+  "GONG10": {
+   "state": "soldout"
+  },
+  "GONG16": {
+   "state": "soldout"
+  },
+  "GONG41": {
+   "state": "soldout"
+  },
+  "KLPB04": {
+   "state": "unknown"
+  },
+  "KLPB10": {
+   "state": "soldout"
+  },
+  "KLPB16": {
+   "state": "soldout"
+  },
+  "KLPB41": {
    "state": "soldout"
   }
  }
