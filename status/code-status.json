@@ -1,15 +1,15 @@
 {
- "checkedAt": "2026-12-07T18:32:39+09:00",
+ "checkedAt": "2026-12-07T19:32:09+09:00",
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
   "PTFM05": {
    "state": "ok"
   },
   "PKDT05": {
-   "state": "unknown"
+   "state": "ok"
   },
   "UYTF41": {
-   "state": "soldout"
+   "state": "ok"
   },
   "HGKI04": {
    "state": "ok"
