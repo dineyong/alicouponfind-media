@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T19:32:09+09:00",
+ "checkedAt": "2026-12-07T20:33:32+09:00",
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
   "PTFM05": {
@@ -15,6 +15,9 @@
    "state": "ok"
   },
   "JHFD10": {
+   "state": "ok"
+  },
+  "OPTW16": {
    "state": "ok"
   },
   "GONG04": {
@@ -40,9 +43,6 @@
   },
   "KLPB41": {
    "state": "unknown"
-  },
-  "OPTW16": {
-   "state": "ok"
   }
  }
 }
