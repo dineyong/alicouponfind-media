@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T15:35:28+09:00",
+ "checkedAt": "2026-12-07T17:32:20+09:00",
  "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
   "PTFM05": {
@@ -21,10 +21,10 @@
    "state": "ok"
   },
   "GONG10": {
-   "state": "ok"
+   "state": "soldout"
   },
   "GONG16": {
-   "state": "ok"
+   "state": "soldout"
   },
   "GONG41": {
    "state": "ok"
@@ -33,10 +33,10 @@
    "state": "unknown"
   },
   "KLPB10": {
-   "state": "unknown"
+   "state": "soldout"
   },
   "KLPB16": {
-   "state": "unknown"
+   "state": "soldout"
   },
   "KLPB41": {
    "state": "unknown"
