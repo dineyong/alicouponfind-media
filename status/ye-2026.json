@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:35:02+09:00",
+  "updatedAt": "2026-12-08T21:34:05+09:00",
   "basis": "알리 결제창 직접 확인 (주문 안 함)",
   "headline": "브랜드+ 1.5만 원 코드 새로 열림",
   "codes": [
@@ -9,7 +9,7 @@
       "minimum": 50000,
       "discount": 6000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -18,7 +18,7 @@
       "minimum": 56000,
       "discount": 7000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -27,7 +27,7 @@
       "minimum": 110000,
       "discount": 13000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -36,7 +36,7 @@
       "minimum": 125000,
       "discount": 15000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -45,7 +45,7 @@
       "minimum": 200000,
       "discount": 22000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -54,7 +54,7 @@
       "minimum": 250000,
       "discount": 30000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -63,7 +63,7 @@
       "minimum": 500000,
       "discount": 55000,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": "12.07 00:02"
     },
     {
@@ -72,7 +72,7 @@
       "minimum": 34,
       "discount": 4,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     },
     {
@@ -81,7 +81,7 @@
       "minimum": 84,
       "discount": 10,
       "state": "soldout",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": "2026-12-07T17:32:20+09:00"
     },
     {
@@ -90,7 +90,7 @@
       "minimum": 149,
       "discount": 16,
       "state": "soldout",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": "2026-12-07T17:32:20+09:00"
     },
     {
@@ -99,7 +99,7 @@
       "minimum": 374,
       "discount": 41,
       "state": "ok",
-      "checkedAt": "2026-12-08T20:35:02+09:00",
+      "checkedAt": "2026-12-08T21:34:05+09:00",
       "soldoutAt": null
     }
   ],
