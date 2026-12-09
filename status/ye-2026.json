@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T17:33:45+09:00",
+  "updatedAt": "2026-12-09T18:55:36+09:00",
   "basis": "알리 결제창 직접 확인 (주문 안 함)",
-  "headline": "브랜드+ 1.5만 원 코드 새로 열림",
+  "headline": "달러 4달러 코드도 소진",
   "codes": [
     {
       "code": "HGKI04",
@@ -9,7 +9,7 @@
       "minimum": 50000,
       "discount": 6000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -18,7 +18,7 @@
       "minimum": 56000,
       "discount": 7000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -27,7 +27,7 @@
       "minimum": 110000,
       "discount": 13000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -36,7 +36,7 @@
       "minimum": 125000,
       "discount": 15000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -45,7 +45,7 @@
       "minimum": 200000,
       "discount": 22000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -54,7 +54,7 @@
       "minimum": 250000,
       "discount": 30000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     },
     {
@@ -63,7 +63,7 @@
       "minimum": 500000,
       "discount": 55000,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": "12.07 00:02"
     },
     {
@@ -71,9 +71,9 @@
       "currency": "USD",
       "minimum": 34,
       "discount": 4,
-      "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
-      "soldoutAt": null
+      "state": "soldout",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
+      "soldoutAt": "2026-12-09T18:55:36+09:00"
     },
     {
       "code": "GONG10",
@@ -81,7 +81,7 @@
       "minimum": 84,
       "discount": 10,
       "state": "soldout",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": "2026-12-07T17:32:20+09:00"
     },
     {
@@ -90,7 +90,7 @@
       "minimum": 149,
       "discount": 16,
       "state": "soldout",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": "2026-12-07T17:32:20+09:00"
     },
     {
@@ -99,7 +99,7 @@
       "minimum": 374,
       "discount": 41,
       "state": "ok",
-      "checkedAt": "2026-12-09T17:33:45+09:00",
+      "checkedAt": "2026-12-09T18:55:36+09:00",
       "soldoutAt": null
     }
   ],
@@ -122,6 +122,10 @@
     "큰 금액 코드는 0시 직후 소진됐다 다시 열리기도 해요, 결제창에서 확인"
   ],
   "news": [
+    {
+      "at": "12.09",
+      "text": "18:55 달러 US$34 이상 US$4 코드(GONG04) 소진 확인, 달러 코드는 US$374 이상 US$41만 사용 가능"
+    },
     {
       "at": "12.08",
       "text": "12:2x 브랜드+ 전용 12.5만 원 이상 15,000원 코드(PTFN06) 새로 열림, 결제창 사용 가능 (슈퍼 브랜드위크 쿠폰 적용 가능 상품만)"

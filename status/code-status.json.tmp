@@ -1,0 +1,51 @@
+{
+ "checkedAt": "2026-12-09T18:55:36+09:00",
+ "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
+ "codes": {
+  "PTFM05": {
+   "state": "ok"
+  },
+  "PKDT05": {
+   "state": "ok"
+  },
+  "UYTF41": {
+   "state": "ok"
+  },
+  "HGKI04": {
+   "state": "ok"
+  },
+  "JHFD10": {
+   "state": "ok"
+  },
+  "OPTW16": {
+   "state": "ok"
+  },
+  "PTFN06": {
+   "state": "ok"
+  },
+  "GONG04": {
+   "state": "soldout"
+  },
+  "GONG10": {
+   "state": "soldout"
+  },
+  "GONG16": {
+   "state": "soldout"
+  },
+  "GONG41": {
+   "state": "ok"
+  },
+  "KLPB04": {
+   "state": "soldout"
+  },
+  "KLPB10": {
+   "state": "soldout"
+  },
+  "KLPB16": {
+   "state": "soldout"
+  },
+  "KLPB41": {
+   "state": "unknown"
+  }
+ }
+}
