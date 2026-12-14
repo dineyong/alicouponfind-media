@@ -1,18 +1,18 @@
 {
- "checkedAt": "2026-12-15T00:16:00+09:00",
- "method": "checkout --try (nothing ordered)",
+ "checkedAt": "2026-12-15T00:52:00+09:00",
+ "method": "알리 결제 화면에서 코드 직접 입력 (주문 안 함)",
  "codes": {
+  "OQNDS99": {
+   "state": "ok"
+  },
   "NEKQE38": {
-   "state": "ok",
-   "checkedAt": "2026-12-15T00:16:00+09:00"
+   "state": "ok"
   },
   "APETW21": {
-   "state": "ok",
-   "checkedAt": "2026-12-15T00:16:00+09:00"
+   "state": "ok"
   },
   "WOZJN82": {
-   "state": "unknown",
-   "checkedAt": "2026-12-15T00:16:00+09:00"
+   "state": "ok"
   }
  }
 }
