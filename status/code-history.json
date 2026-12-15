@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "gapHours": 6,
+ "updatedAt": "2026-12-15T15:24:56+09:00",
+ "sales": {
+  "merry-winter-2026": {
+   "sale": "merry-winter-2026",
+   "updatedAt": "2026-12-15T15:24:56+09:00",
+   "records": {
+    "KRW": {
+     "APETW21": {
+      "firstChecked": "2026-12-15T00:16:00+09:00",
+      "lastChecked": "2026-12-15T15:24:56+09:00",
+      "reads": 17,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "unrecorded",
+      "minimum": 80000.0,
+      "discount": 8500.0
+     },
+     "NEKQE38": {
+      "firstChecked": "2026-12-15T00:16:00+09:00",
+      "lastChecked": "2026-12-15T15:24:56+09:00",
+      "reads": 17,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "unrecorded",
+      "minimum": 50000.0,
+      "discount": 5300.0
+     },
+     "OQNDS99": {
+      "firstChecked": "2026-12-15T00:52:00+09:00",
+      "lastChecked": "2026-12-15T15:24:56+09:00",
+      "reads": 16,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "unrecorded",
+      "minimum": 40000.0,
+      "discount": 4100.0
+     },
+     "WOZJN82": {
+      "firstChecked": "2026-12-15T00:52:00+09:00",
+      "lastChecked": "2026-12-15T15:24:56+09:00",
+      "reads": 16,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "unrecorded",
+      "minimum": 140000.0,
+      "discount": 15000.0
+     }
+    },
+    "USD": {
+     "OQNDS99": {
+      "firstChecked": "2026-12-15T08:57:00+09:00",
+      "lastChecked": "2026-12-15T08:57:00+09:00",
+      "reads": 1,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "exact_difference",
+      "minimum": 29.0,
+      "discount": 3.0
+     },
+     "NEKQE38": {
+      "firstChecked": "2026-12-15T08:57:00+09:00",
+      "lastChecked": "2026-12-15T08:57:00+09:00",
+      "reads": 1,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "exact_difference",
+      "minimum": 38.0,
+      "discount": 4.0
+     },
+     "APETW21": {
+      "firstChecked": "2026-12-15T08:57:00+09:00",
+      "lastChecked": "2026-12-15T08:57:00+09:00",
+      "reads": 1,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "exact_difference",
+      "minimum": 66.0,
+      "discount": 7.0
+     },
+     "WOZJN82": {
+      "firstChecked": "2026-12-15T08:57:00+09:00",
+      "lastChecked": "2026-12-15T08:57:00+09:00",
+      "reads": 1,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "inferred",
+      "minimum": 104.0,
+      "discount": 11.0
+     }
+    }
+   },
+   "entries": [
+    {
+     "sale": "merry-winter-2026",
+     "code": "APETW21",
+     "currency": "KRW",
+     "at": "2026-12-15T00:16:00+09:00",
+     "state": "ok",
+     "evidence": "unrecorded",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "NEKQE38",
+     "currency": "KRW",
+     "at": "2026-12-15T00:16:00+09:00",
+     "state": "ok",
+     "evidence": "unrecorded",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "OQNDS99",
+     "currency": "KRW",
+     "at": "2026-12-15T00:52:00+09:00",
+     "state": "ok",
+     "evidence": "unrecorded",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "WOZJN82",
+     "currency": "KRW",
+     "at": "2026-12-15T00:52:00+09:00",
+     "state": "ok",
+     "evidence": "unrecorded",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "OQNDS99",
+     "currency": "USD",
+     "at": "2026-12-15T08:57:00+09:00",
+     "state": "ok",
+     "evidence": "exact_difference",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "NEKQE38",
+     "currency": "USD",
+     "at": "2026-12-15T08:57:00+09:00",
+     "state": "ok",
+     "evidence": "exact_difference",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "APETW21",
+     "currency": "USD",
+     "at": "2026-12-15T08:57:00+09:00",
+     "state": "ok",
+     "evidence": "exact_difference",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "WOZJN82",
+     "currency": "USD",
+     "at": "2026-12-15T08:57:00+09:00",
+     "state": "ok",
+     "evidence": "inferred",
+     "reason": "first"
+    }
+   ]
+  }
+ }
+}
