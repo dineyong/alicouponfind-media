@@ -1,50 +1,50 @@
 {
  "version": 1,
  "gapHours": 6,
- "updatedAt": "2026-12-15T15:24:56+09:00",
+ "updatedAt": "2026-12-15T16:24:41+09:00",
  "sales": {
   "merry-winter-2026": {
    "sale": "merry-winter-2026",
-   "updatedAt": "2026-12-15T15:24:56+09:00",
+   "updatedAt": "2026-12-15T16:24:41+09:00",
    "records": {
     "KRW": {
      "APETW21": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-15T15:24:56+09:00",
-      "reads": 17,
+      "lastChecked": "2026-12-15T16:24:41+09:00",
+      "reads": 18,
       "state": "ok",
       "unconfirmed": [],
-      "evidence": "unrecorded",
+      "evidence": "exact_difference",
       "minimum": 80000.0,
       "discount": 8500.0
      },
      "NEKQE38": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-15T15:24:56+09:00",
-      "reads": 17,
+      "lastChecked": "2026-12-15T16:24:41+09:00",
+      "reads": 18,
       "state": "ok",
       "unconfirmed": [],
-      "evidence": "unrecorded",
+      "evidence": "exact_difference",
       "minimum": 50000.0,
       "discount": 5300.0
      },
      "OQNDS99": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-15T15:24:56+09:00",
-      "reads": 16,
+      "lastChecked": "2026-12-15T16:24:41+09:00",
+      "reads": 17,
       "state": "ok",
       "unconfirmed": [],
-      "evidence": "unrecorded",
+      "evidence": "exact_difference",
       "minimum": 40000.0,
       "discount": 4100.0
      },
      "WOZJN82": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-15T15:24:56+09:00",
-      "reads": 16,
+      "lastChecked": "2026-12-15T16:24:41+09:00",
+      "reads": 17,
       "state": "ok",
       "unconfirmed": [],
-      "evidence": "unrecorded",
+      "evidence": "inferred",
       "minimum": 140000.0,
       "discount": 15000.0
      }
