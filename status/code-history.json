@@ -1,17 +1,17 @@
 {
  "version": 1,
  "gapHours": 6,
- "updatedAt": "2026-12-17T15:21:35+09:00",
+ "updatedAt": "2026-12-17T16:21:36+09:00",
  "sales": {
   "merry-winter-2026": {
    "sale": "merry-winter-2026",
-   "updatedAt": "2026-12-17T15:21:35+09:00",
+   "updatedAt": "2026-12-17T16:21:36+09:00",
    "records": {
     "KRW": {
      "APETW21": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-17T15:21:35+09:00",
-      "reads": 63,
+      "lastChecked": "2026-12-17T16:21:36+09:00",
+      "reads": 64,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -20,8 +20,8 @@
      },
      "NEKQE38": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-17T15:21:35+09:00",
-      "reads": 63,
+      "lastChecked": "2026-12-17T16:21:36+09:00",
+      "reads": 64,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -30,8 +30,8 @@
      },
      "OQNDS99": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-17T15:21:35+09:00",
-      "reads": 62,
+      "lastChecked": "2026-12-17T16:21:36+09:00",
+      "reads": 63,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -40,13 +40,23 @@
      },
      "WOZJN82": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-17T15:21:35+09:00",
-      "reads": 62,
+      "lastChecked": "2026-12-17T16:21:36+09:00",
+      "reads": 63,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "inferred",
       "minimum": 140000.0,
       "discount": 15000.0
+     },
+     "QLEUU33": {
+      "firstChecked": "2026-12-17T16:21:36+09:00",
+      "lastChecked": "2026-12-17T16:21:36+09:00",
+      "reads": 1,
+      "state": "ok",
+      "unconfirmed": [],
+      "evidence": "exact_difference",
+      "minimum": 110000.0,
+      "discount": 11000.0
      }
     },
     "USD": {
@@ -163,6 +173,15 @@
      "at": "2026-12-15T08:57:00+09:00",
      "state": "ok",
      "evidence": "inferred",
+     "reason": "first"
+    },
+    {
+     "sale": "merry-winter-2026",
+     "code": "QLEUU33",
+     "currency": "KRW",
+     "at": "2026-12-17T16:21:36+09:00",
+     "state": "ok",
+     "evidence": "exact_difference",
      "reason": "first"
     }
    ]
