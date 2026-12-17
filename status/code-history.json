@@ -1,17 +1,17 @@
 {
  "version": 1,
  "gapHours": 6,
- "updatedAt": "2026-12-17T22:21:36+09:00",
+ "updatedAt": "2026-12-17T23:21:41+09:00",
  "sales": {
   "merry-winter-2026": {
    "sale": "merry-winter-2026",
-   "updatedAt": "2026-12-17T22:21:36+09:00",
+   "updatedAt": "2026-12-17T23:21:41+09:00",
    "records": {
     "KRW": {
      "APETW21": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-17T22:21:36+09:00",
-      "reads": 70,
+      "lastChecked": "2026-12-17T23:21:41+09:00",
+      "reads": 71,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -20,8 +20,8 @@
      },
      "NEKQE38": {
       "firstChecked": "2026-12-15T00:16:00+09:00",
-      "lastChecked": "2026-12-17T22:21:36+09:00",
-      "reads": 70,
+      "lastChecked": "2026-12-17T23:21:41+09:00",
+      "reads": 71,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -30,8 +30,8 @@
      },
      "OQNDS99": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-17T22:21:36+09:00",
-      "reads": 69,
+      "lastChecked": "2026-12-17T23:21:41+09:00",
+      "reads": 70,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
@@ -40,8 +40,8 @@
      },
      "WOZJN82": {
       "firstChecked": "2026-12-15T00:52:00+09:00",
-      "lastChecked": "2026-12-17T22:21:36+09:00",
-      "reads": 69,
+      "lastChecked": "2026-12-17T23:21:41+09:00",
+      "reads": 70,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "inferred",
@@ -50,8 +50,8 @@
      },
      "QLEUU33": {
       "firstChecked": "2026-12-17T16:21:36+09:00",
-      "lastChecked": "2026-12-17T22:21:36+09:00",
-      "reads": 7,
+      "lastChecked": "2026-12-17T23:21:41+09:00",
+      "reads": 8,
       "state": "ok",
       "unconfirmed": [],
       "evidence": "exact_difference",
